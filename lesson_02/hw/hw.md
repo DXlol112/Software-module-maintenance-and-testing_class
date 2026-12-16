@@ -1,4 +1,4 @@
-# Домашние задание № 2
+# Домашнее задание № 2
 
 ## Что надо было сделать
 
@@ -9,4 +9,60 @@
 
 ### Задание 1
 
-![Пример решения задания 1. В DevTools красным подчёркнут метод запроса PUT.](../../assets/lesson_02/task01_example.png)
+![Метод запроса](../../assets/lesson_02/task01.png)
+
+### Задание 2
+
+![Статус ответа](../../assets/lesson_02/task02.png)
+
+### Задание 3
+
+![JSON в запросе](../../assets/lesson_02/task03.png)
+
+### Задание 4
+
+![JSON в ответе](../../assets/lesson_02/task04.png)
+
+### Задание 5
+
+![Cookie](../../assets/lesson_02/task05.png)
+
+### Задание 6
+
+![Заголовки запроса](../../assets/lesson_02/task06.png)
+
+### Задание 7
+
+![Заголовки ответа](../../assets/lesson_02/task07.png)
+
+### Задание 8
+
+![Query параметры](../../assets/lesson_02/task08.png)
+
+### Задание 9
+
+![Local Storage](../../assets/lesson_02/task09.png)
+
+### Задание 10
+
+![Session Storage](../../assets/lesson_02/task10.png)
+
+### Задание 11
+
+![Кэш браузера](../../assets/lesson_02/task11.png)
+
+### Задание 12
+
+![Мобильная вёрстка](../../assets/lesson_02/task12.png)
+
+### Задание 13
+
+![CSS цвет](../../assets/lesson_02/task13.png)
+
+### Задание 14
+
+![CSS шрифт](../../assets/lesson_02/task14.png)
+
+### Задание 15
+
+![Валидация поля](../../assets/lesson_02/task15.png)

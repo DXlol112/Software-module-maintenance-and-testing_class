@@ -6,38 +6,43 @@
 
 | Занятие | Конспект | Домашняя работа |
 | :---: | :---: | :---: |
-| 1 | | |
-| 2 | | |
+| 1 | | [Основы тестирования](lesson_01/hw/hw.md) |
+| 2 | | [DevTools для тестировщика](lesson_02/hw/hw.md) |
 
 ## Структура
 
 ```text
 .
+├── .github/
+│   └── .gitkeep
 ├── assets/
 │   └── lesson_02/
-│       └── task14_error.png
+│       ├── task01.png
+│       ├── task01_example.png
+│       ├── task02.png
+│       ├── task03.png
+│       ├── task04.png
+│       ├── task05.png
+│       ├── task06.png
+│       ├── task07.png
+│       ├── task08.png
+│       ├── task09.png
+│       ├── task10.png
+│       ├── task11.png
+│       ├── task12.png
+│       ├── task13.png
+│       ├── task14.png
+│       └── task15.png
 ├── lesson_01/
 │   ├── class/
-│   │   ├── main.py
-│   │   └── report.md
+│   │   └── .gitkeep
 │   └── hw/
-│       ├── hw.md
-│       └── main.py
+│       └── hw.md
 ├── lesson_02/
 │   ├── class/
-│   │   ├── main.py
-│   │   └── report.md
+│   │   └── .gitkeep
 │   └── hw/
-│       ├── main.py
-│       └── report.md
-├── lesson_03/
-│   └── class/
-│       ├── main.py
-│       └── report.md
-├── lesson_04/
-│   └── class/
-│       └── main.py
+│       └── hw.md
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
